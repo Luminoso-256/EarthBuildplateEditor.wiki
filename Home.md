@@ -1,0 +1,1 @@
+This wiki contains some documentation on the Minecraft Earth buildplate format, and some information on how EarthBuildplateEditor treats it.
